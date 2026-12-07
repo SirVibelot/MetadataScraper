@@ -92,6 +92,26 @@ Tests/
   MetadataTests.swift   Swift Testing suite
 ```
 
+## Contributing
+
+Contributions are welcome. The `main` branch is protected, so all changes go through a pull request and need the maintainer's approval before they're merged.
+
+1. **Fork** this repository and create a branch for your change, for example `feature/batch-export` or `fix/heic-orientation`.
+2. **Make your change.** Keep it focused on one feature or fix, and make sure the project builds and the tests pass:
+   ```bash
+   xcodebuild test -scheme MetadataScraper -destination 'platform=macOS'
+   ```
+   If you add or remove files, run `xcodegen generate` and commit the updated project.
+3. **Open a pull request** against `main` with a description that covers:
+   - **For a feature:** what it does, why it's useful, and how to try it.
+   - **For a bug fix:** what was wrong, how to reproduce it, and how your change fixes it.
+   - Screenshots or a short recording for any UI change, and which platforms you tested on (iPhone, iPad, Mac).
+4. **Respond to review.** Pushing new commits after approval resets it, and all review comments need to be resolved before merging.
+
+Please keep the app fully on-device: pull requests that add network access, analytics or tracking won't be accepted.
+
+Found a bug but don't want to fix it yourself? [Open an issue](https://github.com/SirVibelot/MetadataScraper/issues) describing what happened and how to reproduce it.
+
 ## License
 
 [MIT](LICENSE)
